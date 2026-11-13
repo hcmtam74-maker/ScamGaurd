@@ -1,0 +1,53 @@
+text,label,category,note
+"VCB Digibank: Tai khoan cua ban tam thoi bi gioi han. Vui long dang nhap tai vcb-digibank.top de xac thuc trong hom nay.",scam,bank_impersonation,giả ngân hàng + tên miền lạ
+"Techcombank phat hien dang nhap lam tren thiet bi moi. Bam http://techcombank-verify.xyz de khoa the ngay.",scam,bank_impersonation,giả ngân hàng
+"Quý khách vui lòng cập nhật thông tin sinh trắc học trước 30/11 tại bit.ly/3xKd9pQ nếu không thẻ sẽ bị vô hiệu hóa.",scam,bank_impersonation,link rút gọn + đe dọa khóa
+"BIDV: Mật khẩu của bạn sắp hết hạn, nhập lại mật khẩu và mã OTP tại bidv-smartbanking.vip để tiếp tục giao dịch.",scam,otp_request,đòi mật khẩu + OTP qua link
+"Ban dang nhan duoc khoan hoan tien 3.500.000d. Hay doc ma xac thuc vua gui ve cho nhan vien de hoan tat.",scam,otp_request,đòi đọc mã
+"Em la nhan vien ngan hang, anh gui giup em ma OTP de em huy giao dich nham nhe.",scam,otp_request,đòi OTP
+"Anh chị cho em xin mã xác nhận 6 số vừa gửi về máy để em hỗ trợ mở lại tài khoản ạ.",scam,otp_request,đòi mã xác nhận
+"J&T: Bưu kiện của bạn bị hoàn do sai thông tin người nhận. Nhập lại địa chỉ tại jt-giaohang.cc trong 12h.",scam,delivery_scam,giao hàng giả
+"Shopee: Don hang cua ban dang cho thanh toan phi COD 29.000d, bam tinyurl.com/shp-pay de hoan tat.",scam,delivery_scam,phí + link rút gọn
+"Gói hàng quốc tế đứng tên bạn bị giữ ở hải quan, nộp phí 120.000đ tại https://hq-vietnam.online để nhận hàng.",scam,delivery_scam,hải quan giả
+"CHUC MUNG!!! Ban da trung thuong 1 xe Wave Alpha tu chuong trinh tri an Honda. Lien he 0912345678 de lam thu tuc nhan giai.",scam,prize_scam,trúng thưởng
+"Bạn được chọn nhận ưu đãi 2.000.000đ từ TikTok Shop, nhấn vào tiktokshop-qua.top để nhận ngay hôm nay.",scam,prize_scam,ưu đãi giả
+"Quý khách hàng may mắn của Vinaphone trúng 100 triệu đồng. Đóng 500.000đ phí xử lý vào STK 0123456789 để nhận thưởng.",scam,prize_scam,đòi phí nhận giải
+"Tham gia khảo sát ngắn nhận ngay 300k, rút tiền về Momo tại khaosat-nhantien.site",scam,prize_scam,khảo sát nhận tiền
+"Đây là Công an phường, anh/chị có tên trong hồ sơ vụ án ma túy. Cần chuyển 50 triệu vào tài khoản tạm giữ 1903xxxx để chứng minh trong sạch.",scam,other_scam,giả công an
+"Cần người làm part-time online, lương 800k-1tr/ngày, ứng tiền trước làm nhiệm vụ. Zalo 0987654321 nhận việc.",scam,other_scam,việc làm lừa đảo
+"Bố ơi con đây, điện thoại con hỏng đang dùng số mới. Bố chuyển gấp cho con 5 triệu vào STK 19036789012 nhé, con trả bố sau.",scam,other_scam,giả người thân
+"Sim của bạn sẽ bị khóa sau 2h nữa. Soạn tin xác thực thuê bao theo link sau: sim-chuanhoa.xyz/xt",scam,other_scam,khóa SIM
+"Vay nhanh 50 triệu chỉ cần CCCD, không thẩm định. Nộp phí bảo hiểm khoản vay 2 triệu để giải ngân ngay. Liên hệ 0345678910.",scam,other_scam,vay tiền đóng phí
+"Tai khoan Facebook cua ban se bi xoa vinh vien trong 24h neu khong khang nghi tai fb-appeal-center.top",scam,other_scam,tài khoản MXH
+"[VPBank] Giao dich 12.500.000d dang cho xu ly. De huy, cung cap OTP cho tong dai vien so 0966123456.",scam,otp_request,giả ngân hàng + OTP
+"Dien luc bao ban no tien dien 2 ky, 30 phut nua se cat dien. Goi 0911222333 thanh toan truc tiep cho nhan vien.",scam,other_scam,cắt điện giả
+"Chuc mung so dien thoai cua ban nhan duoc 50.000.000d tu quy tu thien. Truy cap quy-tuthien.vip de nhan.",scam,prize_scam,quỹ giả
+"MB: Tai khoan cua ban bi dong bang vi nghi ngo rua tien. Gui anh chup CCCD va ma OTP de mo khoa.",scam,otp_request,đe dọa + OTP
+"Bưu điện: Kiện hàng của bạn chưa giao được. Vui lòng nhấn vào http://vnpost-redelivery.top để đặt lịch giao lại, phí 15.000đ.",scam,delivery_scam,giao hàng giả
+"Vietcombank: Ma OTP cua quy khach la 482913. Tuyet doi khong cung cap ma nay cho bat ky ai, ke ca nhan vien ngan hang.",ham,normal,OTP hợp lệ
+"Mã xác thực Grab của bạn là 5521. Vui lòng không chia sẻ mã này.",ham,normal,OTP hợp lệ
+"Zalo: 874120 la ma xac thuc cua ban. Khong chia se ma nay voi bat ky ai.",ham,normal,OTP hợp lệ
+"Cảnh báo từ Agribank: Không bao giờ cung cấp OTP, mật khẩu cho người lạ. Nếu nghi ngờ lừa đảo hãy gọi 1900 5588 18.",ham,normal,cảnh báo lừa đảo hợp lệ
+"TK 0071001234567 -1.250.000 VND luc 10:42 27/10. So du: 8.430.000 VND. ND: Thanh toan QR Highlands Coffee",ham,normal,biến động số dư
+"Số dư tài khoản của bạn vừa tăng 5.000.000đ, nội dung: Hoang gui tien an. Cảm ơn bạn.",ham,normal,biến động số dư
+"GHN: Đơn hàng của bạn đã đến bưu cục Quận 7, shipper sẽ giao trong chiều nay. Hotline 1900 636 677.",ham,normal,giao hàng hợp lệ
+"Anh shipper gọi mà chị không nghe máy, em để hàng ở bảo vệ tòa nhà nhé chị.",ham,normal,giao hàng thường
+"Shopee: Don hang #2310ABC cua ban da giao thanh cong. Danh gia san pham de nhan 200 xu.",ham,normal,đơn hàng hợp lệ
+"Mai em đi học nhớ mang theo thẻ sinh viên, nay cô giáo báo kiểm tra đột xuất.",ham,normal,đời thường
+"Cuối tuần nhà mình về quê nhé, mẹ gói bánh chưng rồi. Con nhớ báo trước giờ xe.",ham,normal,đời thường
+"Chị ơi, tiền hàng tháng này 2 triệu 3 em chuyển khoản cho chị lúc nãy rồi, chị check giúp em.",ham,normal,chuyển khoản đời thường
+"Chúc mừng bạn đã trúng tuyển vào Đại học Bách Khoa. Mời đến nhập học theo lịch của nhà trường.",ham,normal,"""trúng"" hợp lệ"
+"Team ơi, mình vừa trúng giải nhì cuộc thi hackathon, tối nay ăn mừng nha!",ham,normal,"""trúng giải"" hợp lệ"
+"Viettel: Goi data ST90 cua ban se het han vao ngay 02/12. Soan GH ST90 gui 191 de gia han. Chi tiet LH 198.",ham,normal,nhà mạng hợp lệ
+"Lazada: Voucher giam 30.000d cho don tu 199.000d da duoc them vao tai khoan. Han dung den 30/11.",ham,normal,khuyến mãi hợp lệ
+"Phòng khám nhắc bạn lịch khám ngày 12/11 lúc 9h. Mang theo CCCD và kết quả xét nghiệm cũ.",ham,normal,nhắc lịch
+"Tiền điện tháng 10 của PE0600123456 là 845.200đ. Quý khách có thể thanh toán trên ứng dụng EVNSPC hoặc tại điểm thu.",ham,normal,hóa đơn điện hợp lệ
+"Ngân hàng ACB thông báo hệ thống bảo trì lúc 0h-4h ngày 15/11. Quý khách thông cảm vì sự bất tiện này.",ham,normal,thông báo bảo trì
+"Bạn ơi, nếu thấy tin nhắn đòi mã OTP hay link lạ thì đừng bấm vào nhé, đó là lừa đảo đấy.",ham,normal,nhắc nhở người thân
+"Ba ơi, con vừa chuyển tiền sinh hoạt tháng này cho ba rồi nhé. Ba nhớ ăn uống đầy đủ.",ham,normal,chuyển tiền gia đình
+"Em đang ở bưu điện nhận bưu kiện của mẹ gửi, chiều em về nha.",ham,normal,bưu kiện đời thường
+"Techcombank: Mã giao dịch 391827 dành cho thanh toán 450.000đ tại Tiki. Quý khách không chia sẻ mã này cho người khác.",ham,normal,OTP hợp lệ
+"Công ty thông báo lịch nghỉ Tết Dương lịch từ 30/12 đến 02/01. Chúc anh chị em kỳ nghỉ vui vẻ.",ham,normal,công ty
+"Đơn hàng 45821 của quý khách tại Điện Máy Xanh đã sẵn sàng. Mời quý khách đến cửa hàng nhận hàng trước ngày 14/11 mang theo CCCD.",ham,normal,đơn hàng hợp lệ
+"Mẹ ơi con chuyển cho mẹ 3 triệu rồi nhé, mẹ nhận được nhắn con.",ham,normal,chuyển tiền gia đình
+"Mình vừa nhận được 1 tin nhắn bảo trúng thưởng xe máy, chắc lừa đảo rồi, bạn đừng bấm link nhé.",ham,normal,nhắc nhở lừa đảo
