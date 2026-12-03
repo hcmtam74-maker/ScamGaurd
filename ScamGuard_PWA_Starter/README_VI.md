@@ -50,3 +50,8 @@ Không có file Android nào bị sửa trong quá trình tạo dự án này. G
 
 ## Màn hình chào ScamGuard
 Bản cập nhật này hiển thị màn hình giới thiệu toàn màn hình bằng tiếng Việt khi người dùng chưa đăng nhập. Nút Bắt đầu ngay (vùng nút trên ảnh) mở màn hình đăng nhập/đăng ký hiện có. Sau khi đăng nhập thành công, ứng dụng chuyển vào Dashboard. Ảnh giao diện nằm tại `frontend/public/scamguard-welcome.png`.
+
+## Cập nhật màn hình chào
+- Màn hình chào đã được thu gọn trong khung tỷ lệ 16:9, tối đa 1120px trên máy tính.
+- Nút Bắt đầu ngay là nút HTML thật, có vùng nhấn riêng, hỗ trợ chuột và cảm ứng; nhấn sẽ mở màn hình đăng nhập.
+- Nếu màn hình cũ vẫn còn trong trình duyệt, hãy tải lại cứng bằng Ctrl + F5.

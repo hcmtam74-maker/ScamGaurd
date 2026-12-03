@@ -52,6 +52,22 @@ def init_db():
             conn.execute("ALTER TABLE scans ADD COLUMN user_id INTEGER REFERENCES users(id)")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_scans_user_id ON scans(user_id)")
 
+        conn.execute("""CREATE TABLE IF NOT EXISTS rewards (
+            id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
+            event_key TEXT NOT NULL, points INTEGER NOT NULL, label TEXT NOT NULL,
+            created_at TEXT NOT NULL, UNIQUE(user_id,event_key))""")
+
+def reward_day():
+    return datetime.now(timezone(timedelta(hours=7))).date().isoformat()
+
+def award(conn, user_id, key, points, label):
+    cur = conn.execute("INSERT OR IGNORE INTO rewards(user_id,event_key,points,label,created_at) VALUES(?,?,?,?,?)",
+        (user_id,key,points,label,datetime.now(timezone.utc).isoformat()))
+    return points if cur.rowcount else 0
+
+def balance(conn, uid):
+    return conn.execute("SELECT COALESCE(SUM(points),0) FROM rewards WHERE user_id=?",(uid,)).fetchone()[0]
+
 def b64url(data: bytes) -> str:
     return base64.urlsafe_b64encode(data).rstrip(b"=").decode("ascii")
 
@@ -161,7 +177,10 @@ def scan(req: ScanRequest, user=Depends(current_user)):
             "INSERT INTO scans(kind,level,score,reasons,advice,created_at,user_id) VALUES(?,?,?,?,?,?,?)",
             (result.kind,result.level,result.score,"\n".join(result.reasons),result.advice,created,user["id"]))
         scan_id = cur.lastrowid
-    return {"id":scan_id,"kind":result.kind,"level":result.level,"score":result.score,
+        digest = hmac.new(TOKEN_SECRET.encode(), " ".join(req.text.strip().lower().split()).encode(), hashlib.sha256).hexdigest()
+        points = {"LOW":10,"REVIEW":25,"HIGH":50}.get(result.level,0)
+        earned = award(conn,user["id"],f"scan:{reward_day()}:{req.kind}:{digest}",points,f"Kiểm tra {req.kind} – {result.level}") if points and req.text.strip() else 0
+    return {"reward_points":earned,"id":scan_id,"kind":result.kind,"level":result.level,"score":result.score,
             "reasons":result.reasons,"advice":result.advice,"created_at":created}
 
 @app.get("/api/history")
@@ -178,3 +197,36 @@ def clear_history(user=Depends(current_user)):
     with connect() as conn:
         conn.execute("DELETE FROM scans WHERE user_id=?", (user["id"],))
     return {"deleted":True}
+
+
+@app.get("/api/rewards")
+def rewards(user=Depends(current_user)):
+    with connect() as conn:
+        rows = conn.execute("SELECT id,points,label,created_at FROM rewards WHERE user_id=? ORDER BY id DESC LIMIT 50",(user["id"],)).fetchall()
+        today = datetime.fromisoformat(reward_day()).date()
+        monday = today - timedelta(days=today.weekday())
+        days = [monday + timedelta(days=i) for i in range(7)]
+        keys = {r[0] for r in conn.execute("SELECT event_key FROM rewards WHERE user_id=? AND event_key BETWEEN ? AND ?", (user["id"], "login:"+days[0].isoformat(), "login:"+days[-1].isoformat()))}
+        week = [{"date": d.isoformat(), "status": "claimed" if "login:"+d.isoformat() in keys else "missed" if d < today else "today" if d == today else "future"} for d in days]
+        return {"balance":balance(conn,user["id"]),"events":[dict(r) for r in rows],"daily_claimed":"login:"+today.isoformat() in keys,"week":week}
+
+
+@app.post("/api/rewards/claim")
+def claim_daily(user=Depends(current_user)):
+    with connect() as conn:
+        earned = award(conn,user["id"],"login:"+reward_day(),50,"Điểm danh hằng ngày")
+        return {"earned":earned,"balance":balance(conn,user["id"]),"daily_claimed":True}
+
+class RedeemRequest(BaseModel):
+    points: int = Field(ge=1000,le=100000000)
+
+@app.post("/api/rewards/redeem")
+def redeem(req: RedeemRequest,user=Depends(current_user)):
+    if req.points % 1000:
+        raise HTTPException(422,"Chỉ đổi theo bội số 1.000 điểm.")
+    with connect() as conn:
+        conn.execute("BEGIN IMMEDIATE")
+        if balance(conn,user["id"]) < req.points:
+            raise HTTPException(400,"Không đủ điểm.")
+        award(conn,user["id"],"redeem:"+secrets.token_hex(16),-req.points,"Quy đổi mô phỏng")
+        return {"balance":balance(conn,user["id"]),"vnd":req.points,"simulated":True}

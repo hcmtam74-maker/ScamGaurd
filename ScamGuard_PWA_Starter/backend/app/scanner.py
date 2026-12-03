@@ -1,6 +1,8 @@
 from dataclasses import asdict, dataclass
 from urllib.parse import urlparse
 import re
+import os
+from .webcheck import fetch_page, inspect_html
 
 @dataclass
 class ScanResult:
@@ -67,6 +69,15 @@ def scan_url(text: str) -> ScanResult:
         points += 20; reasons.append("Tên miền chứa nhiều dấu gạch nối")
     if any(word in host for word in ("verify", "login", "secure", "update-account")) and host.count(".") >= 2:
         points += 20; reasons.append("Tên miền phụ có từ khóa đăng nhập/xác minh")
-    if not reasons:
-        reasons.append("Chưa thấy dấu hiệu rõ ràng trong bộ quy tắc cơ bản")
+    if os.getenv("SCAMGUARD_CONTENT_SCAN") == "1":
+        try:
+            final_url, html = fetch_page(normalized)
+            extra, evidence = inspect_html(html, final_url)
+            points += extra; reasons.extend(evidence)
+            reasons.append("Đã kiểm tra HTML tĩnh; không thực thi JavaScript. Tham số truy vấn không được gửi.")
+        except Exception:
+            reasons.append("Không kiểm tra được nội dung đích; kết quả chỉ dựa trên cấu trúc URL.")
+            points = max(points, 25)
+    else:
+        reasons.append("Chưa bật kiểm tra nội dung đích; kết quả chỉ dựa trên cấu trúc URL.")
     return _result("URL", points, reasons)
