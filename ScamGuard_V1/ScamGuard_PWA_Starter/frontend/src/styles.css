@@ -30,62 +30,44 @@
 .logout-mini{margin-left:auto;border:1px solid #314968;border-radius:8px;background:#132d4c;color:#b8c9df;width:28px;height:28px}
 
 
-/* ScamGuard welcome splash — compact canvas with a real, accessible click target */
-.welcome-screen{
-  min-height:100vh;
-  min-height:100svh;
-  width:100%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  overflow:hidden;
-  padding:20px;
-  box-sizing:border-box;
-  background:radial-gradient(ellipse at 50% 45%,#082d61 0%,#031a3a 58%,#02132b 100%);
-}
-.welcome-screen-content{
-  position:relative;
-  width:min(100%, 1120px);
-  aspect-ratio:1648 / 928;
-  max-height:calc(100svh - 40px);
-  background:#031a3a url('/scamguard-welcome.png') center / 100% 100% no-repeat;
-  border-radius:18px;
-  overflow:hidden;
-  box-shadow:0 24px 70px #0008,0 0 36px #087dff22;
-}
-.welcome-screen-brand{display:none}
-.welcome-screen-content h1,
-.welcome-screen-content p{display:none}
-.welcome-start{
-  position:absolute;
-  z-index:10;
-  left:50%;
-  top:52.6%;
-  transform:translate(-50%,-50%);
-  width:31%;
-  height:11%;
-  min-width:190px;
-  min-height:54px;
-  padding:0;
-  border:2px solid transparent;
-  border-radius:999px;
-  background:transparent;
-  color:transparent;
-  cursor:pointer;
-  font-size:0;
-  pointer-events:auto;
-  touch-action:manipulation;
-  -webkit-tap-highlight-color:transparent;
-}
-.welcome-start:hover{background:#ffffff0b;box-shadow:0 0 0 2px #69dcff88,0 0 28px #0ba8ff66}
-.welcome-start:focus-visible{outline:3px solid #7deaff;outline-offset:4px}
-.welcome-start svg{display:none}
-@media(max-width:700px){
-  .welcome-screen{padding:10px}
-  .welcome-screen-content{width:100%;max-height:none;border-radius:12px}
-  .welcome-start{width:39%;min-width:0;height:11%;min-height:0;top:52.6%}
-}
-@media(max-width:420px){
-  .welcome-screen-content{width:100%}
-  .welcome-start{width:42%;height:12%}
-}
+
+/* Royal Gold — shared theme, risk colors remain semantic. */
+:root{color-scheme:dark;--bg:#0d1420;--side:#171e2a;--panel:#222936;--line:#3b414b;--gold:#e9c77d;--muted:#bdb8ad;--ink:#fff9ef;color:var(--ink);background:var(--bg)}
+body,.main-area{background:var(--bg);color:var(--ink)}
+.sidebar{background:var(--side);color:var(--ink);border-right:1px solid var(--line)}
+.brand-mark,.primary-btn,.welcome-start{background:linear-gradient(110deg,#e9c77d,#b58b43);color:#10141c;box-shadow:0 5px 16px #0003}
+.brand span,.workspace-label,.nav-item,.profile span,.privacy-mini span{color:var(--muted)}
+.nav-item.active{background:#403421;color:var(--gold);box-shadow:inset 3px 0 var(--gold)}
+.nav-chevron,.privacy-mini,.eyebrow,.auth-eyebrow,.text-btn,.welcome-row h1 span,.field-foot button,.privacy-note svg,.auth-switch button{color:var(--gold)}
+.privacy-mini,.profile,.footer,.topbar,.history-row,.setting-row,.auth-safe{border-color:var(--line)}
+.avatar,.logout-mini{background:#403421;color:var(--gold);border-color:#685438}
+.topbar,.panel,.stat-card,.auth-card,.period-pill,.danger-ghost{background:var(--panel);border-color:var(--line)}
+.crumb b,.welcome-row h1,.page-intro h1,.section-heading h3,.panel h3,.stat-card strong,.history-main b,.score,.score-display strong,.setting-row b,.auth-brand b,.auth-card h1,.auth-form label{color:var(--ink)}
+.crumb,.top-status,.welcome-row p,.page-intro p,.section-heading p,.panel-head p,.period-pill,.stat-card span,.stat-spark,.history-main span,.history-main small,.score small,.tips-panel p,.tip-line,.footer,.field-label,.field-foot,.privacy-note,.result-placeholder p,.result-steps span,.result-card-top,.score-display span,.result-card li,.advice p,.empty,.setting-row p,.auth-brand span,.auth-sub,.auth-form small,.auth-switch,.auth-safe{color:var(--muted)}
+.hero-card{background:radial-gradient(circle at 77% 40%,#50422c,#272a30 40%,#171e2a 75%);box-shadow:0 12px 30px #0003}
+.hero-tag,.hero-copy p{color:#e2d4b7}.hero-btn,.floating-chip{background:#e9c77d;color:#171e2a}.shield-big{background:linear-gradient(150deg,#f5dfa8,#ac8438);color:#fff9ef}.orbit{border-color:#e9c77d40}
+.stat-icon.blue,.history-kind,.history-kind.url,.tips-icon,.result-steps i,.setting-icon,.empty div{background:#403421;color:var(--gold)}
+.stat-icon.red,.risk-pill.high,.error-box,.auth-error{background:#48252a;color:#fca5a5;border-color:#794049}
+.stat-icon.amber,.risk-pill.review,.disclaimer,.setting-state{background:#44351d;color:#fbbf24;border-color:#69542c}
+.risk-pill.low,.setting-state.on{background:#17392c;color:#86efac}.risk-pill.invalid{background:#343b47;color:#d1d5db}
+.tips-panel{background:linear-gradient(150deg,#222936,#1b222e)}
+.tab-switch,.meter{background:#111824}.tab-switch button{color:var(--muted)}.tab-switch button.selected{background:#403421;color:var(--gold)}
+.scan-panel textarea,.auth-form input{background:#111824;border-color:var(--line);color:var(--ink)}
+.scan-panel textarea:focus,.auth-form input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #e9c77d20}
+.scan-panel textarea::placeholder,.auth-form input::placeholder{color:#a5a5a7}
+.result-orb{background:radial-gradient(circle,#493b26,#222936);color:var(--gold)}.advice{background:#302b24;color:var(--gold)}
+.danger-ghost{color:#fca5a5;border-color:#794049}.mobile-menu,.close-nav{color:var(--gold)}
+.auth-shell{background:radial-gradient(circle at 18% 15%,#403421 0,transparent 35%),linear-gradient(135deg,#0d1420,#292c35)}
+.result-card.invalid .meter i{background:#9ca3af}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.welcome-screen{min-height:100vh;min-height:100svh;display:grid;place-items:center;background:linear-gradient(135deg,#0d1420,#292c35);padding:clamp(24px,5vw,72px)}
+.welcome-screen-content{width:min(100%,1280px);min-height:min(680px,80svh);display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:auto 1fr auto;column-gap:clamp(24px,5vw,80px);align-items:center}
+.welcome-screen-brand{grid-column:1/-1;display:flex;align-items:center;gap:12px;color:var(--gold);font-size:25px}.welcome-screen-brand strong{color:var(--ink)}
+.welcome-kicker{font-size:11px;letter-spacing:3px;font-weight:800;color:var(--gold)}
+.welcome-copy h1{font-size:clamp(30px,4.2vw,58px);line-height:1.22;letter-spacing:-.035em;margin:22px 0;color:var(--ink)}.welcome-copy h1 span{color:var(--gold)}
+.welcome-copy p{font-size:clamp(13px,1.25vw,17px);line-height:1.85;color:var(--muted);margin:0 0 28px}
+.welcome-start{display:inline-flex;align-items:center;gap:24px;border:0;border-radius:9px;padding:15px 24px;font-weight:800;font-size:15px;transition:filter .2s,transform .2s}.welcome-start:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.welcome-art{display:grid;place-items:center;background:radial-gradient(circle,#e9c77d15,transparent 65%)}.welcome-art svg{width:min(100%,420px);height:auto}
+.welcome-footer{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #e9c77d22;padding-top:18px;font-size:11px;color:var(--muted)}
+@media(max-width:700px){.welcome-screen{padding:28px 24px}.welcome-screen-content{grid-template-columns:1fr;grid-template-rows:auto auto auto auto;gap:28px;text-align:center}.welcome-screen-brand{justify-content:center}.welcome-art{grid-row:2}.welcome-art svg{width:min(52vw,240px)}.welcome-copy h1{margin:14px 0}.welcome-footer{justify-content:center;flex-wrap:wrap}.topbar{height:auto;min-height:68px;flex-wrap:wrap;gap:8px;padding-block:8px}.topbar>div:last-child{gap:6px!important}.topbar .top-status{min-width:0!important;font-size:14px!important;padding:0 10px!important;height:44px!important}.topbar button[aria-label="Mở trang nhận thưởng"]{height:44px!important}}
+@media(prefers-reduced-motion:reduce){.welcome-start,.primary-btn,.nav-item{transition:none;transform:none!important}}
