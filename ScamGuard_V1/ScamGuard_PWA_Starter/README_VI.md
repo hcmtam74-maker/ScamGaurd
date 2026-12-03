@@ -55,3 +55,17 @@ Bản cập nhật này hiển thị màn hình giới thiệu toàn màn hình 
 - Màn hình chào đã được thu gọn trong khung tỷ lệ 16:9, tối đa 1120px trên máy tính.
 - Nút Bắt đầu ngay là nút HTML thật, có vùng nhấn riêng, hỗ trợ chuột và cảm ứng; nhấn sẽ mở màn hình đăng nhập.
 - Nếu màn hình cũ vẫn còn trong trình duyệt, hãy tải lại cứng bằng Ctrl + F5.
+
+## Backend Android (PostgreSQL)
+Backend Android được đặt riêng trong `android_backend/`; backend PWA hiện tại vẫn dùng SQLite và không bị thay đổi. Dịch vụ Android chạy trên cổng `8001` để tránh xung đột với API PWA ở cổng `8000`.
+
+Yêu cầu Docker Desktop. Mở PowerShell tại thư mục `android_backend` rồi chạy:
+
+```powershell
+py setup_env.py
+docker compose up --build -d
+```
+
+Mở `http://localhost:8001/docs` để thử API, hoặc `http://localhost:8001/health` để kiểm tra dịch vụ. Dừng dịch vụ bằng `docker compose stop` tại thư mục `android_backend`.
+
+Khi gọi từ Android Emulator, dùng `http://10.0.2.2:8001/`; điện thoại cùng Wi-Fi dùng `http://IP_CUA_PC:8001/`. Dữ liệu PostgreSQL được lưu trong Docker volume riêng `postgres_data`. Backend này lưu nội dung SMS được gửi lên; chỉ dùng dữ liệu thử nghiệm cho đến khi nhóm thống nhất chính sách đồng ý và lưu trữ dữ liệu.
