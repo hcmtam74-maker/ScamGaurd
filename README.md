@@ -1,7 +1,7 @@
 # ScamGaurd
 # ScamGuard PWA – Premium Security
 
-Dự án web app mới, tách biệt hoàn toàn với thư mục Android hiện tại.
+Dự án web app mới, tách biệt hoàn toàn với thư mục Android hiện tại..
 
 ## Yêu cầu
 - Windows 10/11
