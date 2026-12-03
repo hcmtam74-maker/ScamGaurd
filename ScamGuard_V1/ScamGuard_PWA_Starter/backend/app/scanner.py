@@ -3,6 +3,7 @@ from urllib.parse import urlparse
 import re
 import os
 from .webcheck import fetch_page, inspect_html
+from .intel import reputation, domain_age
 
 @dataclass
 class ScanResult:
@@ -69,12 +70,25 @@ def scan_url(text: str) -> ScanResult:
         points += 20; reasons.append("Tên miền chứa nhiều dấu gạch nối")
     if any(word in host for word in ("verify", "login", "secure", "update-account")) and host.count(".") >= 2:
         points += 20; reasons.append("Tên miền phụ có từ khóa đăng nhập/xác minh")
+    if uri.query:
+        reasons.append('URL có tham số; có thể chứa dữ liệu riêng tư hoặc thay đổi nội dung.')
+        if os.getenv('SCAMGUARD_FULL_QUERY') != '1': points = max(points,25)
+    if os.getenv('SCAMGUARD_GSB_KEY'):
+        lookup = normalized if os.getenv('SCAMGUARD_FULL_QUERY')=='1' else uri._replace(query='',fragment='').geturl()
+        extra, note = reputation(lookup); points += extra; reasons.append(note)
+    else: reasons.append('Safe Browsing chưa cấu hình API key.')
     if os.getenv("SCAMGUARD_CONTENT_SCAN") == "1":
         try:
             final_url, html = fetch_page(normalized)
+            if urlparse(final_url).hostname != host:
+                reasons.append('URL chuyển hướng sang host khác; đã phân tích đích cuối.')
+                if os.getenv('SCAMGUARD_GSB_KEY'):
+                    dest = urlparse(final_url)
+                    extra, note = reputation(final_url if os.getenv('SCAMGUARD_FULL_QUERY')=='1' else dest._replace(query='',fragment='').geturl()); points += extra; reasons.append(note)
+            extra, note = domain_age(final_url); points += extra; reasons.append(note)
             extra, evidence = inspect_html(html, final_url)
             points += extra; reasons.extend(evidence)
-            reasons.append("Đã kiểm tra HTML tĩnh; không thực thi JavaScript. Tham số truy vấn không được gửi.")
+            reasons.append("Đã kiểm tra HTML và JavaScript tĩnh; không thực thi JavaScript. " + ("Cho phép gửi tham số truy vấn." if os.getenv("SCAMGUARD_FULL_QUERY")=="1" else "Không gửi tham số truy vấn."))
         except Exception:
             reasons.append("Không kiểm tra được nội dung đích; kết quả chỉ dựa trên cấu trúc URL.")
             points = max(points, 25)
