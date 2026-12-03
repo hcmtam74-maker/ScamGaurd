@@ -1,10 +1,22 @@
+
+
 # II. PHÂN CÔNG CHI TIẾT CHO 5 THÀNH VIÊN
+
+
+
+| STT | Tên                 | Nhiệm Vụ     |
+| --- | ------------------- | ------------ |
+| 1   | Hoàng Công Minh Tâm | thành viên 1 |
+| 2   | Lương Quốc Khánh    | thành viên 2 |
+| 3   | Nguyễn Ngô Gia Bảo  | thành viên 3 |
+| 4   | Phạm Thành Ngữ      | thành viên 4 |
+| 5   | Hà Anh Tú           | thành viên 5 |
+
 
 
 ## THÀNH VIÊN 1: PHÁT TRIỂN GIAO DIỆN VÀ QUẢN LÝ TỔNG THỂ HỆ THỐNG
 
 **Vai trò:** Frontend Developer + System Analyst.
-
 
 ### 1. Công việc nghiên cứu
 
@@ -15,9 +27,7 @@
 
 ### 2. Công việc lập trình
 
-
 Trực tiếp xây dựng giao diện ứng dụng bằng Kotlin và Jetpack Compose.
-
 
 Các chức năng cần thực hiện:
 
@@ -39,7 +49,6 @@ Các chức năng cần thực hiện:
 
 ### 4. Công việc viết báo cáo
 
-
 Viết các nội dung:
 
 - Giới thiệu giao diện ứng dụng ScamGuard.
@@ -49,7 +58,7 @@ Viết các nội dung:
 - Hình ảnh giao diện thực tế.
 - Kết quả kiểm thử giao diện.
 
-### Sản phẩm bàn giao
+**Sản phẩm bàn giao:**
 
 - Mã nguồn Android.
 - Bộ giao diện ứng dụng.
@@ -57,10 +66,14 @@ Viết các nội dung:
 - Báo cáo thiết kế và phát triển giao diện.
 
 
+
+---
+
+
+
 ## THÀNH VIÊN 2: PHÁT TRIỂN BACKEND VÀ CƠ SỞ DỮ LIỆU
 
 **Vai trò:** Backend Developer + Database Developer.
-
 
 ### 1. Công việc nghiên cứu
 
@@ -72,9 +85,7 @@ Viết các nội dung:
 
 ### 2. Công việc lập trình
 
-
 Trực tiếp xây dựng hệ thống Backend bằng Python và FastAPI.
-
 
 Các chức năng cần thực hiện:
 
@@ -100,7 +111,6 @@ Các chức năng cần thực hiện:
 
 ### 4. Công việc viết báo cáo
 
-
 Viết các nội dung:
 
 - Kiến trúc Backend của ScamGuard.
@@ -111,7 +121,7 @@ Viết các nội dung:
 - Hình ảnh kiểm thử API.
 - Kết quả xây dựng Backend.
 
-### Sản phẩm bàn giao
+**Sản phẩm bàn giao:**
 
 - Mã nguồn Backend.
 - Cơ sở dữ liệu PostgreSQL.
@@ -120,10 +130,14 @@ Viết các nội dung:
 - Báo cáo phát triển Backend.
 
 
+
+---
+
+
+
 ## THÀNH VIÊN 3: PHÁT TRIỂN AI PHÂN TÍCH VÀ NHẬN DIỆN TIN NHẮN LỪA ĐẢO
 
 **Vai trò:** AI Engineer / Machine Learning Developer.
-
 
 ### 1. Công việc nghiên cứu
 
@@ -135,9 +149,7 @@ Viết các nội dung:
 
 ### 2. Công việc lập trình
 
-
 Trực tiếp sử dụng Python để xây dựng module AI phát hiện tin nhắn lừa đảo.
-
 
 Các chức năng cần thực hiện:
 
@@ -161,7 +173,6 @@ Các chức năng cần thực hiện:
 
 ### 4. Công việc viết báo cáo
 
-
 Viết các nội dung:
 
 - Tổng quan về AI và NLP.
@@ -172,7 +183,7 @@ Viết các nội dung:
 - Các chỉ số đánh giá mô hình.
 - Kết quả thực nghiệm và nhận xét.
 
-### Sản phẩm bàn giao
+**Sản phẩm bàn giao:**
 
 - Bộ dữ liệu SMS kiểm thử.
 - Mã nguồn AI.
@@ -181,10 +192,14 @@ Viết các nội dung:
 - Báo cáo kết quả thực nghiệm.
 
 
+
+---
+
+
+
 ## THÀNH VIÊN 4: PHÁT TRIỂN HỆ THỐNG PHÂN TÍCH VÀ PHÁT HIỆN ĐƯỜNG LINK LỪA ĐẢO
 
 **Vai trò:** URL Security Developer.
-
 
 ### 1. Công việc nghiên cứu
 
@@ -196,9 +211,7 @@ Viết các nội dung:
 
 ### 2. Công việc lập trình
 
-
 Trực tiếp sử dụng Python để xây dựng module phân tích URL.
-
 
 Các chức năng cần thực hiện:
 
@@ -215,23 +228,20 @@ Các chức năng cần thực hiện:
 
 Ví dụ kết quả:
 
-
-```json
+```
 {
-  "url": "https://example.com",
-  "risk_level": "HIGH",
-  "is_suspicious": true,
-  "reasons": [
-  "Suspicious domain",
-  "Potential phishing behavior"
-  ],
-  "recommendation": "Do not enter personal information"
+  "url": "https://example.com",
+  "risk_level": "HIGH",
+  "is_suspicious": true,
+  "reasons": [
+    "Suspicious domain",
+    "Potential phishing behavior"
+  ],
+  "recommendation": "Do not enter personal information"
 }
 ```
 
-
 Đây là dữ liệu minh họa cho định dạng kết quả, không phải kết luận về một website thực tế.
-
 
 ### 3. Công việc kiểm thử
 
@@ -244,7 +254,6 @@ Ví dụ kết quả:
 
 ### 4. Công việc viết báo cáo
 
-
 Viết các nội dung:
 
 - Tổng quan về phishing và website lừa đảo.
@@ -255,7 +264,7 @@ Viết các nội dung:
 - Kết quả kiểm thử.
 - Đánh giá hiệu quả của module.
 
-### Sản phẩm bàn giao
+**Sản phẩm bàn giao:**
 
 - Mã nguồn URL Detection.
 - Module phân tích đường link.
@@ -264,10 +273,14 @@ Viết các nội dung:
 - Báo cáo phát triển và kiểm thử URL.
 
 
+
+---
+
+
+
 ## THÀNH VIÊN 5: PHÁT TRIỂN HỆ THỐNG CẢNH BÁO, BẢO MẬT VÀ KIỂM THỬ TỔNG THỂ
 
 **Vai trò:** Security Developer + Notification Developer + QA Engineer.
-
 
 ### 1. Công việc nghiên cứu
 
@@ -279,14 +292,11 @@ Viết các nội dung:
 
 ### 2. Công việc lập trình
 
-
 Trực tiếp sử dụng Kotlin và Python để xây dựng module cảnh báo và hỗ trợ bảo mật.
-
 
 Các chức năng cần thực hiện:
 
-
-#### A. Xây dựng hệ thống cảnh báo
+**A. Xây dựng hệ thống cảnh báo**
 
 - Tạo hệ thống thông báo trên Android.
 - Hiển thị cảnh báo khi Backend trả về kết quả có nguy cơ cao.
@@ -294,7 +304,7 @@ Các chức năng cần thực hiện:
 - Hiển thị nguyên nhân phát hiện nguy hiểm.
 - Đưa ra khuyến nghị hành động cho người dùng.
 
-#### B. Xây dựng chức năng bảo vệ chủ động
+**B. Xây dựng chức năng bảo vệ chủ động**
 
 - Nghiên cứu và triển khai tiếp nhận SMS bằng cơ chế Android phù hợp.
 - Xử lý sự kiện SMS mới trong phạm vi được cấp quyền.
@@ -302,7 +312,7 @@ Các chức năng cần thực hiện:
 - Tiếp nhận kết quả và hiển thị cảnh báo.
 - Xây dựng chức năng bật/tắt bảo vệ.
 
-#### C. Xây dựng chức năng quản lý bảo mật
+**C. Xây dựng chức năng quản lý bảo mật**
 
 - Kiểm tra quyền truy cập của ứng dụng.
 - Xây dựng giao diện quản lý trạng thái bảo vệ.
@@ -310,7 +320,7 @@ Các chức năng cần thực hiện:
 - Hỗ trợ xóa lịch sử kiểm tra.
 - Xử lý lỗi khi không thể kết nối máy chủ.
 
-#### D. Hỗ trợ kiểm thử tổng thể
+**D. Hỗ trợ kiểm thử tổng thể**
 
 - Kiểm tra quy trình hoạt động từ Android đến Backend.
 - Kiểm tra khả năng kết nối với AI và URL Detection.
@@ -330,7 +340,6 @@ Các chức năng cần thực hiện:
 
 ### 4. Công việc viết báo cáo
 
-
 Viết các nội dung:
 
 - Cơ chế cảnh báo trên Android.
@@ -341,7 +350,7 @@ Viết các nội dung:
 - Các lỗi phát hiện và cách khắc phục.
 - Kết quả kiểm thử tổng thể.
 
-### Sản phẩm bàn giao
+**Sản phẩm bàn giao:**
 
 - Mã nguồn hệ thống cảnh báo.
 - Module tiếp nhận SMS theo quyền được cấp.
@@ -350,42 +359,55 @@ Viết các nội dung:
 - Báo cáo kiểm thử tổng thể.
 
 
+
+---
+
+
+
 # III. BẢNG TỔNG HỢP PHÂN CÔNG
 
-| Thành viên | Module phụ trách | Công nghệ chính | Nhiệm vụ code | Nhiệm vụ báo cáo |
-| --- | --- | --- | --- | --- |
-| 1 | Giao diện Android | Kotlin, Jetpack Compose | Lập trình giao diện, kết nối API | Thiết kế và phát triển Android |
-| 2 | Backend và Database | Python, FastAPI, PostgreSQL | Xây dựng API, Database | Kiến trúc Backend và Database |
-| 3 | AI nhận diện SMS | Python, NLP, Scikit-learn | Xây dựng mô hình AI | Phương pháp và kết quả AI |
-| 4 | Phân tích URL | Python, Google Safe Browsing API | Xây dựng URL Detection | Phương pháp phát hiện URL |
-| 5 | Cảnh báo và bảo mật | Kotlin, Python | Xây dựng cảnh báo, tiếp nhận SMS, bảo mật | Cảnh báo, bảo mật và kiểm thử |
+| **Thành viên** | **Module phụ trách** | **Công nghệ chính**              | **Nhiệm vụ code**                         | **Nhiệm vụ báo cáo**           |
+| -------------- | -------------------- | -------------------------------- | ----------------------------------------- | ------------------------------ |
+| 1              | Giao diện Android    | Kotlin, Jetpack Compose          | Lập trình giao diện, kết nối API          | Thiết kế và phát triển Android |
+| 2              | Backend và Database  | Python, FastAPI, PostgreSQL      | Xây dựng API, Database                    | Kiến trúc Backend và Database  |
+| 3              | AI nhận diện SMS     | Python, NLP, Scikit-learn        | Xây dựng mô hình AI                       | Phương pháp và kết quả AI      |
+| 4              | Phân tích URL        | Python, Google Safe Browsing API | Xây dựng URL Detection                    | Phương pháp phát hiện URL      |
+| 5              | Cảnh báo và bảo mật  | Kotlin, Python                   | Xây dựng cảnh báo, tiếp nhận SMS, bảo mật | Cảnh báo, bảo mật và kiểm thử  |
+
 
 
 # IV. PHÂN CHIA CÔNG VIỆC VIẾT BÁO CÁO CHUNG
 
 Ngoài báo cáo chuyên môn riêng, cả 5 thành viên phải tham gia xây dựng báo cáo tổng kết dự án.
 
-| Nội dung báo cáo | Người phụ trách chính | Người phối hợp |
-| --- | --- | --- |
-| Chương 1: Tổng quan đề tài | Thành viên 1 | Cả nhóm |
-| Chương 2: Cơ sở lý thuyết và công nghệ | Thành viên 2 | Thành viên 3, 4, 5 |
-| Chương 3: Phân tích và thiết kế hệ thống | Thành viên 1 | Thành viên 2, 3 |
-| Chương 4: Xây dựng và phát triển hệ thống | Cả 5 thành viên | Cả nhóm |
-| Chương 5: Kiểm thử và đánh giá | Thành viên 5 | Thành viên 2, 3, 4 |
-| Chương 6: Kết luận và hướng phát triển | Thành viên 1 | Cả nhóm |
+| **Nội dung báo cáo**                      | **Người phụ trách chính** | **Người phối hợp** |
+| ----------------------------------------- | ------------------------- | ------------------ |
+| Chương 1: Tổng quan đề tài                | Thành viên 1              | Cả nhóm            |
+| Chương 2: Cơ sở lý thuyết và công nghệ    | Thành viên 2              | Thành viên 3, 4, 5 |
+| Chương 3: Phân tích và thiết kế hệ thống  | Thành viên 1              | Thành viên 2, 3    |
+| Chương 4: Xây dựng và phát triển hệ thống | Cả 5 thành viên           | Cả nhóm            |
+| Chương 5: Kiểm thử và đánh giá            | Thành viên 5              | Thành viên 2, 3, 4 |
+| Chương 6: Kết luận và hướng phát triển    | Thành viên 1              | Cả nhóm            |
 
-Quy định: Thành viên nào phụ trách module nào phải trực tiếp viết phần mô tả module đó trong Chương 4, cung cấp hình ảnh giao diện, sơ đồ, đoạn code minh họa và kết quả kiểm thử.
+
+
+**Quy định:** Thành viên nào phụ trách module nào phải trực tiếp viết phần mô tả module đó trong Chương 4, cung cấp hình ảnh giao diện, sơ đồ, đoạn code minh họa và kết quả kiểm thử.
+
+
+
+---
+
+
 
 # V. KẾ HOẠCH THỰC HIỆN TRONG 8 TUẦN
 
-| Thời gian | Thành viên 1 | Thành viên 2 | Thành viên 3 | Thành viên 4 | Thành viên 5 |
-| --- | --- | --- | --- | --- | --- |
-| Tuần 1 | Phân tích yêu cầu, thiết kế hệ thống | Nghiên cứu Android, dựng giao diện | Tạo Backend cơ bản | Nghiên cứu AI, chuẩn bị dữ liệu | Nghiên cứu URL, Android SMS |
-| Tuần 2 | Hoàn thiện sơ đồ hệ thống | Lập trình Dashboard | Thiết kế Database, API | Tiền xử lý dữ liệu | Lập trình hệ thống cảnh báo cơ bản |
-| Tuần 3 | Hỗ trợ tích hợp | Xây dựng URL/SMS Checker UI | Xây dựng API phân tích | Xây dựng mô hình AI | Xây dựng module tiếp nhận SMS |
-| Tuần 4 | Kiểm tra tiến độ, viết báo cáo | Kết nối API | Tích hợp AI và URL | Hoàn thiện AI Detection | Hoàn thiện Notification |
-| Tuần 5 | Kiểm tra luồng hệ thống | Hoàn thiện giao diện | Hoàn thiện lịch sử kiểm tra | Kiểm thử mô hình | Phát triển bảo mật |
-| Tuần 6 | Hỗ trợ tích hợp | Hoàn thiện Android | Hoàn thiện Backend | Tối ưu AI | Kiểm thử tổng thể |
-| Tuần 7 | Hoàn thiện báo cáo chung | Kiểm thử giao diện | Kiểm thử API | Đánh giá AI | Đánh giá bảo mật |
-| Tuần 8 | Tổng hợp và thuyết trình | Hoàn thiện APK | Hoàn thiện Backend | Hoàn thiện báo cáo AI | Hoàn thiện báo cáo kiểm thử |
-
+| **Thời gian** | **Thành viên 1**                     | **Thành viên 2**                   | **Thành viên 3**            | **Thành viên 4**                | **Thành viên 5**                   |
+| ------------- | ------------------------------------ | ---------------------------------- | --------------------------- | ------------------------------- | ---------------------------------- |
+| Tuần 1        | Phân tích yêu cầu, thiết kế hệ thống | Nghiên cứu Android, dựng giao diện | Tạo Backend cơ bản          | Nghiên cứu AI, chuẩn bị dữ liệu | Nghiên cứu URL, Android SMS        |
+| Tuần 2        | Hoàn thiện sơ đồ hệ thống            | Lập trình Dashboard                | Thiết kế Database, API      | Tiền xử lý dữ liệu              | Lập trình hệ thống cảnh báo cơ bản |
+| Tuần 3        | Hỗ trợ tích hợp                      | Xây dựng URL/SMS Checker UI        | Xây dựng API phân tích      | Xây dựng mô hình AI             | Xây dựng module tiếp nhận SMS      |
+| Tuần 4        | Kiểm tra tiến độ, viết báo cáo       | Kết nối API                        | Tích hợp AI và URL          | Hoàn thiện AI Detection         | Hoàn thiện Notification            |
+| Tuần 5        | Kiểm tra luồng hệ thống              | Hoàn thiện giao diện               | Hoàn thiện lịch sử kiểm tra | Kiểm thử mô hình                | Phát triển bảo mật                 |
+| Tuần 6        | Hỗ trợ tích hợp                      | Hoàn thiện Android                 | Hoàn thiện Backend          | Tối ưu AI                       | Kiểm thử tổng thể                  |
+| Tuần 7        | Hoàn thiện báo cáo chung             | Kiểm thử giao diện                 | Kiểm thử API                | Đánh giá AI                     | Đánh giá bảo mật                   |
+| Tuần 8        | Tổng hợp và thuyết trình             | Hoàn thiện APK                     | Hoàn thiện Backend          | Hoàn thiện báo cáo AI           | Hoàn thiện báo cáo kiểm thử        |
