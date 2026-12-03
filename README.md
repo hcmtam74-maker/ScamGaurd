@@ -9,7 +9,7 @@
 | 1   | Hoàng Công Minh Tâm | thành viên 1 |
 | 2   | Lương Quốc Khánh    | thành viên 2 |
 | 3   | Nguyễn Ngô Gia Bảo  | thành viên 3 |
-| 4   | Phạm Thành Ngữ      | thành viên 4 |
+| 4   | Võ Thành Ngữ        | thành viên 4 |
 | 5   | Hà Anh Tú           | thành viên 5 |
 
 
